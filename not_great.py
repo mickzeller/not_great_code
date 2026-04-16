@@ -14,10 +14,11 @@ modcloth_data = pd.DataFrame(jsonData)
 
 def height_converter(x):
     '''converts heights'''
-    if pd.isna(x): 
+    if pd.isna(x):
         return x
     else:
-        split_x=x.split('ft'); height_in_inches_converted_from_string=int(split_x[0])*12
+        split_x = x.split('ft')
+        height_in_inches_converted_from_string = int(split_x[0]) * 12
         if len(split_x)==2:
             if split_x[1]=='':
                 pass
